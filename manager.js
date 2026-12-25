@@ -4,7 +4,9 @@ const datedTracks = {
       "title": "The New Year",
       "artist": "Death Cab for Cutie",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/3yLgtIF1dEk9LJzaARBRxJ?si=pD6rdB20Tnm-Ayp3Hsd_UQh"
+        "apple": "https://music.apple.com/us/song/the-new-year/718938137",
+        "spotify": "https://open.spotify.com/track/3yLgtIF1dEk9LJzaARBRxJ?si=pD6rdB20Tnm-Ayp3Hsd_UQh",
+        "tidal": "https://tidal.com/track/111439083"
       },
     },
     {
@@ -40,7 +42,9 @@ const datedTracks = {
       "title": "January 10, 2014",
       "artist": "The World Is A Beautiful Place & I Am No Longer Afraid To Die",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/0CZpruCAAoKC9DXB587jeN?si=2e1245dca3714bcdh"
+        "apple": "https://music.apple.com/us/song/january-10th-2014/1485062801",
+        "spotify": "https://open.spotify.com/track/0CZpruCAAoKC9DXB587jeN?si=2e1245dca3714bcdh",
+        "tidal": "https://tidal.com/track/121045916"
       },
     }
   ],
@@ -49,7 +53,9 @@ const datedTracks = {
       "title": "January 11",
       "artist": "Robo Pumpkin",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/6a8bmL8HEhf8k3D1krmajS?si=d22e7e93c1ee4425h"
+        "apple": "https://music.apple.com/us/song/january-11/1589614256",
+        "spotify": "https://open.spotify.com/track/6a8bmL8HEhf8k3D1krmajS?si=d22e7e93c1ee4425h",
+        "tidal": "https://tidal.com/track/200729671"
       },
     }
   ],
@@ -74,7 +80,9 @@ const datedTracks = {
       "title": "January 28",
       "artist": "J. Cole",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/6LBpGdlukUARutol7VgWIS?si=2282bc8f1e4b49cah"
+        "apple": "https://music.apple.com/us/song/january-28th/1600772520",
+        "spotify": "https://open.spotify.com/track/6LBpGdlukUARutol7VgWIS?si=2282bc8f1e4b49cah",
+        "tidal": "https://tidal.com/track/209237047"
       },
     }
   ],
@@ -159,7 +167,9 @@ const datedTracks = {
       "title": "February 26",
       "artist": "Robo Pumpkin",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/4LgpU7rGq7JKBH6w27wpKU?si=2f3c2c8ed22b4b74h"
+        "apple": "https://music.apple.com/us/song/febuary-26/1589614262",
+        "spotify": "https://open.spotify.com/track/4LgpU7rGq7JKBH6w27wpKU?si=2f3c2c8ed22b4b74h",
+        "tidal": "https://tidal.com/track/200729677"
       },
     },
   ],
@@ -171,7 +181,9 @@ const datedTracks = {
       "title": "Casimir Pulaski Day",
       "artist": "Sufjan Stevens",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/53TIOhzNpRpl8xKdscSQSv?si=2027e2eb4f4949bdh"
+        "apple": "https://music.apple.com/us/song/casimir-pulaski-day/328074589",
+        "spotify": "https://open.spotify.com/track/53TIOhzNpRpl8xKdscSQSv?si=2027e2eb4f4949bdh",
+        "tidal": "https://tidal.com/track/19327285"
       },
     }
   ],
@@ -192,7 +204,9 @@ const datedTracks = {
       "title": "March 14",
       "artist": "Drake",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/09lmraDvzBT3pUQ2rUtJzK?si=c114c31fe2964a19h"
+        "apple": "https://music.apple.com/us/song/march-14/1406109905",
+        "spotify": "https://open.spotify.com/track/09lmraDvzBT3pUQ2rUtJzK?si=c114c31fe2964a19h",
+        "tidal": "https://tidal.com/track/92637595"
       },
     }
   ],
@@ -205,7 +219,9 @@ const datedTracks = {
       "title": "(March 19 1983) It Was Probably Green",
       "artist": "Carissa's Wierd",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/6e7oObDahu70V9bd1zsqON?si=46c8672f1ff4481fh"
+        "apple": "https://music.apple.com/us/song/march-19th-1983-it-was-probably-green/1870598440",
+        "spotify": "https://open.spotify.com/track/6e7oObDahu70V9bd1zsqON?si=46c8672f1ff4481fh",
+        "tidal": "https://tidal.com/track/488176644"
       },
     }
   ],
@@ -226,7 +242,9 @@ const datedTracks = {
       "title": "Avery Island / April 1",
       "artist": "Neutral Milk Hotel",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/04aJtorJL9ad4JbExB9IEy?si=6c42c100d4b843ebh"
+        "apple": "https://music.apple.com/us/song/avery-island-april-1st/1839074674",
+        "spotify": "https://open.spotify.com/track/04aJtorJL9ad4JbExB9IEy?si=6c42c100d4b843ebh",
+        "tidal": "https://tidal.com/track/459804495"
       },
     }
   ],
@@ -237,7 +255,9 @@ const datedTracks = {
       "title": "Pride (In The Name Of Love)",
       "artist": "U2",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/3dh2LlmeMqKJbzn2WUgt3d?si=ba0eff13d7494e5bh"
+        "apple": "https://music.apple.com/us/song/pride-in-the-name-of-love/1440732108",
+        "spotify": "https://open.spotify.com/track/3dh2LlmeMqKJbzn2WUgt3d?si=ba0eff13d7494e5bh",
+        "tidal": "https://tidal.com/track/3142287"
       },
     }
   ],
@@ -265,21 +285,27 @@ const datedTracks = {
       "title": "Avril 14",
       "artist": "Aphex Twin",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/1uaGSDFsLdReQgg8p7Obwh?si=4dU3fxMMT9e33Cd9xBG7iAh"
+        "apple": "https://music.apple.com/us/song/avril-14th/282559791",
+        "spotify": "https://open.spotify.com/track/1uaGSDFsLdReQgg8p7Obwh?si=4dU3fxMMT9e33Cd9xBG7iAh",
+        "tidal": "https://tidal.com/track/16025251"
       },
     },
     {
       "title": "April the 14th Part 1",
       "artist": "Gillian Welch",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/5EanV7AK9n1q76Ecxe31YH?si=40398d1870714c36h"
+        "apple": "https://music.apple.com/us/song/april-the-14th-part-1/79765072",
+        "spotify": "https://open.spotify.com/track/5EanV7AK9n1q76Ecxe31YH?si=40398d1870714c36h",
+        "tidal": "https://tidal.com/track/87328208"
       },
     },
     {
       "title": "Día 14 de Abril",
       "artist": "Rosalía",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/623kdaD0Wi2L0L6GyZvXUP?si=e817eba1952b4353h"
+        "apple": "https://music.apple.com/us/song/d%C3%ADa-14-de-abril/1440865392",
+        "spotify": "https://open.spotify.com/track/623kdaD0Wi2L0L6GyZvXUP?si=e817eba1952b4353h",
+        "tidal": "https://tidal.com/track/170958922"
       },
     }
   ],
@@ -294,7 +320,9 @@ const datedTracks = {
       "title": "21/04/20",
       "artist": "Kero Kero Bonito",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/3a6Bj474rn6AGwRGgNBFMp?si=0f6a15f40854447fh"
+        "apple": "https://music.apple.com/us/song/21-04-20/1651278806",
+        "spotify": "https://open.spotify.com/track/3a6Bj474rn6AGwRGgNBFMp?si=0f6a15f40854447fh",
+        "tidal": "https://tidal.com/track/256079594"
       },
     }
   ],
@@ -306,7 +334,9 @@ const datedTracks = {
       "title": "April 25",
       "artist": "The Goalie's Anxiety at the Penalty Kick",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/6loq6S1izAysB74laFPod7?si=MiviSVXNSriNX2v71BCeAAh"
+        "apple": "https://music.apple.com/us/song/april-25/1727430925",
+        "spotify": "https://open.spotify.com/track/6loq6S1izAysB74laFPod7?si=MiviSVXNSriNX2v71BCeAAh",
+        "tidal": "https://tidal.com/track/341818747"
       },
     }
   ],
@@ -328,7 +358,9 @@ const datedTracks = {
       "title": "High Infidelity",
       "artist": "Taylor Swift",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/5kiZGSxgqPdv6rbqL9THdd?si=ed0e024a50244200"
+        "apple": "https://music.apple.com/us/song/high-infidelity/1650841751",
+        "spotify": "https://open.spotify.com/track/5kiZGSxgqPdv6rbqL9THdd?si=ed0e024a50244200",
+        "tidal": "https://tidal.com/track/255413126"
       },
     }
   ],
@@ -350,7 +382,9 @@ const datedTracks = {
       "title": "Third of May",
       "artist": "Fleet Foxes",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2tUiuvEUs1Tw2pnfZUeIz1?si=f74668c5ecf14e40h"
+        "apple": "https://music.apple.com/us/song/third-of-may-%C5%8Ddaigahara/6830331699",
+        "spotify": "https://open.spotify.com/track/2tUiuvEUs1Tw2pnfZUeIz1?si=f74668c5ecf14e40h",
+        "tidal": "https://tidal.com/track/575754422"
       },
     }
   ],
@@ -360,7 +394,9 @@ const datedTracks = {
       "title": "Isis",
       "artist": "Bob Dylan",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/5j216bw8PG0EcIdfu92k4l?si=6122d3344dd84b9fh"
+        "apple": "https://music.apple.com/us/song/isis/181455861",
+        "spotify": "https://open.spotify.com/track/5j216bw8PG0EcIdfu92k4l?si=6122d3344dd84b9fh",
+        "tidal": "https://tidal.com/track/14234201"
       },
     }
   ],
@@ -372,7 +408,9 @@ const datedTracks = {
       "title": "May Ninth",
       "artist": "Khruangbin",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/5yVGW2o9LXaiiS4I3HUM3k?si=26dbf86df5de4a3ch"
+        "apple": "https://music.apple.com/us/song/may-ninth/1721004332",
+        "spotify": "https://open.spotify.com/track/5yVGW2o9LXaiiS4I3HUM3k?si=26dbf86df5de4a3ch",
+        "tidal": "https://tidal.com/track/334814926"
       },
     }
   ],
@@ -381,14 +419,18 @@ const datedTracks = {
       "title": "The Night They Drove Old Dixie Down",
       "artist": "The Band",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2nvcTDmZkRWKNMAL29sLHo?si=47ebe63236444457"
+        "apple": "https://music.apple.com/us/song/the-night-they-drove-old-dixie-down/1440847001",
+        "spotify": "https://open.spotify.com/track/2nvcTDmZkRWKNMAL29sLHo?si=47ebe63236444457",
+        "tidal": "https://tidal.com/track/77820634"
       },
     },
     {
       "title": "Jackie Onassis",
       "artist": "Sammy Rae & The Friends",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2t034uMx7XDFSOEp48dXPI?si=13535ecda39f4656"
+        "apple": "https://music.apple.com/us/song/jackie-onassis/1598701463",
+        "spotify": "https://open.spotify.com/track/2t034uMx7XDFSOEp48dXPI?si=13535ecda39f4656",
+        "tidal": "https://tidal.com/track/207771398"
       },
     }
   ],
@@ -405,7 +447,9 @@ const datedTracks = {
       "title": "Burning",
       "artist": "Sam Smith",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2mb6YdoavL6db22p7XKJQZ?si=be1773d51ff9436e"
+        "apple": "https://music.apple.com/us/song/burning/1536647358",
+        "spotify": "https://open.spotify.com/track/2mb6YdoavL6db22p7XKJQZ?si=be1773d51ff9436e",
+        "tidal": "https://tidal.com/track/291791112"
       },
     }
   ],
@@ -415,7 +459,9 @@ const datedTracks = {
       "title": "21st of May",
       "artist": "Nickel Creek",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/0hyhmEE6fFefO00bGN1yxD?si=bed1745ed7b24281"
+        "apple": "https://music.apple.com/us/song/21st-of-may/821289811",
+        "spotify": "https://open.spotify.com/track/0hyhmEE6fFefO00bGN1yxD?si=bed1745ed7b24281",
+        "tidal": "https://tidal.com/track/27263173"
       },
     }
   ],
@@ -429,7 +475,9 @@ const datedTracks = {
       "title": "Marvin Hits Trina",
       "artist": "Falsettos Cast Recording",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/1Z0cKK7G8qoXcccl6n7t9Y?si=142dfb2960a04f4f"
+        "apple": "https://music.apple.com/us/song/marvin-hits-trina/1271833600",
+        "spotify": "https://open.spotify.com/track/1Z0cKK7G8qoXcccl6n7t9Y?si=142dfb2960a04f4f",
+        "tidal": "https://tidal.com/track/77454242"
       },
     }
   ],
@@ -438,7 +486,17 @@ const datedTracks = {
   "05-30": [],
   "05-31": [],
   "06-01": [],
-  "06-02": [],
+  "06-02": [
+    {
+      "title": "June 2 – Early Version",
+      "artist": "Wednesday",
+      "external_links": {
+        "apple": "https://music.apple.com/us/song/june-2-early-version/6807949338",
+        "spotify": "https://open.spotify.com/track/371NJco2wnSGa4sQu4mRrF",
+        "tidal": "https://tidal.com/track/557789796"
+      }
+    }
+  ],
   "06-03": [
     {
       "title": "Ode to Billie Joe",
@@ -478,13 +536,34 @@ const datedTracks = {
   "06-10": [],
   "06-11": [],
   "06-12": [],
-  "06-13": [],
+  "06-13": [
+    {
+      "title": "Red Apple Falls",
+      "artist": "Smog",
+      "external_links": {
+        "apple": "https://music.apple.com/us/song/red-apple-falls/81252281",
+        "spotify": "https://open.spotify.com/track/6SH1BKeIbeR0pwXh32qpMC",
+        "tidal": "https://tidal.com/track/111768478"
+      }
+    }
+  ],
   "06-14": [
+    {
+      "title": "Red Apple Falls",
+      "artist": "Smog",
+      "external_links": {
+        "apple": "https://music.apple.com/us/song/red-apple-falls/81252281",
+        "spotify": "https://open.spotify.com/track/6SH1BKeIbeR0pwXh32qpMC",
+        "tidal": "https://tidal.com/track/111768478"
+      },
+    },
     {
       "title": "june 14",
       "artist": "Lauren Auder",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/3qY4Ruy2iemcUvUA8pKkly?si=2822ac3abb5f474f"
+        "apple": "https://music.apple.com/us/song/june-14th/1491981919",
+        "spotify": "https://open.spotify.com/track/3qY4Ruy2iemcUvUA8pKkly?si=2822ac3abb5f474f",
+        "tidal": "https://tidal.com/track/127435592"
       },
     }
   ],
@@ -497,7 +576,9 @@ const datedTracks = {
       "title": "party 4 u",
       "artist": "Charli XCX",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2RdEC8Ff83WkX7kDVCHseE?si=718ee72d0aac4de3"
+        "apple": "https://music.apple.com/us/song/party-4-u/1513162746",
+        "spotify": "https://open.spotify.com/track/2RdEC8Ff83WkX7kDVCHseE?si=718ee72d0aac4de3",
+        "tidal": "https://tidal.com/track/141361308"
       },
     }
   ],
@@ -507,14 +588,18 @@ const datedTracks = {
       "title": "June 21st",
       "artist": "Jeff Rosenstock",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/5hIPEByGk0695Dx6E0xgHY?si=fcd3fb94b1e04688"
+        "apple": "https://music.apple.com/us/song/june-21st/6825442206",
+        "spotify": "https://open.spotify.com/track/5hIPEByGk0695Dx6E0xgHY?si=fcd3fb94b1e04688",
+        "tidal": "https://tidal.com/track/234254592"
       },
     },
     {
       "title": "June 21",
-      "artist": "Prototymartyr",
+      "artist": "Protomartyr",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/3DqEUd9EoYPcNCa26U6226?si=3b357c1241d04020"
+        "apple": "https://music.apple.com/us/song/june-21/1499469784",
+        "spotify": "https://open.spotify.com/track/3DqEUd9EoYPcNCa26U6226?si=3b357c1241d04020",
+        "tidal": "https://tidal.com/track/147351443"
       },
     }
   ],
@@ -526,7 +611,9 @@ const datedTracks = {
       "title": "June 25",
       "artist": "Robo Pumpkin",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/3zSM2Yqh0gnGeWSRWqUTxs?si=13e8a0117efe462a"
+        "apple": "https://music.apple.com/us/song/june-25/1589614253",
+        "spotify": "https://open.spotify.com/track/3zSM2Yqh0gnGeWSRWqUTxs?si=13e8a0117efe462a",
+        "tidal": "https://tidal.com/track/200729668"
       },
     }
   ],
@@ -549,7 +636,9 @@ const datedTracks = {
       "title": "Cross Your Mind",
       "artist": "Shelly",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/3a3zDlE4bgI6ZvU00m6o84?si=6db20748396e473d"
+        "apple": "https://music.apple.com/us/song/cross-your-mind/1818928366",
+        "spotify": "https://open.spotify.com/track/3a3zDlE4bgI6ZvU00m6o84?si=6db20748396e473d",
+        "tidal": "https://tidal.com/track/440276410"
       },
     }
   ],
@@ -569,14 +658,18 @@ const datedTracks = {
       "title": "Fourth of July",
       "artist": "Sufjan Stevens",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/5Qnrgqy1pAm9GyNQOgyVFz?si=e2d1999b5c3b4a4d"
+        "apple": "https://music.apple.com/us/song/fourth-of-july/955572623",
+        "spotify": "https://open.spotify.com/track/5Qnrgqy1pAm9GyNQOgyVFz?si=e2d1999b5c3b4a4d",
+        "tidal": "https://tidal.com/track/416302262"
       },
     },
     {
       "title": "The Remedy (I Won't Worry)",
       "artist": "Jason Mraz",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/4tK4ARuilOrBzwVQK73E0Y?si=160e2c7135024cb2"
+        "apple": "https://music.apple.com/us/song/the-remedy-i-wont-worry/30645456",
+        "spotify": "https://open.spotify.com/track/4tK4ARuilOrBzwVQK73E0Y?si=160e2c7135024cb2",
+        "tidal": "https://tidal.com/track/251688309"
       },
     },
     {
@@ -592,42 +685,54 @@ const datedTracks = {
       "title": "Star Witness",
       "artist": "Neko Case",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/17fWdcSAhLc6559youmLap?si=308bb423bcb847bd"
+        "apple": "https://music.apple.com/us/song/star-witness/1485022605",
+        "spotify": "https://open.spotify.com/track/17fWdcSAhLc6559youmLap?si=308bb423bcb847bd",
+        "tidal": "https://tidal.com/track/121127211"
       },
     },
     {
-      "title": "4th of July, Ashbury Park (Sandy)",
+      "title": "4th of July, Asbury Park (Sandy)",
       "artist": "Bruce Springsteen",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/4ssCwrG2WRHV7QxLH91Xk8?si=61fc1d00da674f5b"
+        "apple": "https://music.apple.com/us/song/4th-of-july-asbury-park-sandy/186149937",
+        "spotify": "https://open.spotify.com/track/4ssCwrG2WRHV7QxLH91Xk8?si=61fc1d00da674f5b",
+        "tidal": "https://tidal.com/track/24385372"
       },
     },
     {
       "title": "Saturday in the Park",
       "artist": "Chicago",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/6suCI1pLqqvVVLLvLzjoKc?si=7eb4fc831c5a460d"
+        "apple": "https://music.apple.com/us/song/saturday-in-the-park/28457986",
+        "spotify": "https://open.spotify.com/track/6suCI1pLqqvVVLLvLzjoKc?si=7eb4fc831c5a460d",
+        "tidal": "https://tidal.com/track/3161557"
       },
     },
     {
       "title": "5th of July",
       "artist": "Owl City",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2DT8KK9JK8HqPph9ZuWVn3?si=b16ad4d1d3ec49de"
+        "apple": "https://music.apple.com/us/song/the-5th-of-july/1296817965",
+        "spotify": "https://open.spotify.com/track/2DT8KK9JK8HqPph9ZuWVn3?si=b16ad4d1d3ec49de",
+        "tidal": "https://tidal.com/track/250275142"
       },
     },
     {
       "title": "Knew Better (with Lil Yachty)",
       "artist": "JID",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/0oOXhEAEtXbUc6xjHbIP9j?si=1e2c0485d26c4f55"
+        "apple": "https://music.apple.com/us/song/knew-better/1824319077",
+        "spotify": "https://open.spotify.com/track/0oOXhEAEtXbUc6xjHbIP9j?si=1e2c0485d26c4f55",
+        "tidal": "https://tidal.com/track/445763195"
       },
     },
     {
       "title": "Fourth of July",
       "artist": "Sluice",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/7n2To0qEgpU2dsZh9srwJI?si=f10431c649454738"
+        "apple": "https://music.apple.com/us/song/fourth-of-july/1663565740",
+        "spotify": "https://open.spotify.com/track/7n2To0qEgpU2dsZh9srwJI?si=f10431c649454738",
+        "tidal": "https://tidal.com/track/270301180"
       },
     }
   ],
@@ -636,7 +741,9 @@ const datedTracks = {
       "title": "Cassius, -",
       "artist": "Fleet Foxes",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/3mEvpOYZJMtKgF2dWklmq5?si=ecfbc635dfa941a8"
+        "apple": "https://music.apple.com/us/song/cassius/6830331390",
+        "spotify": "https://open.spotify.com/track/3mEvpOYZJMtKgF2dWklmq5?si=ecfbc635dfa941a8",
+        "tidal": "https://tidal.com/track/575754419"
       },
     },
     {
@@ -652,7 +759,9 @@ const datedTracks = {
       "title": "5th of July",
       "artist": "Owl City",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2DT8KK9JK8HqPph9ZuWVn3?si=b16ad4d1d3ec49de"
+        "apple": "https://music.apple.com/us/song/the-5th-of-july/1296817965",
+        "spotify": "https://open.spotify.com/track/2DT8KK9JK8HqPph9ZuWVn3?si=b16ad4d1d3ec49de",
+        "tidal": "https://tidal.com/track/250275142"
       },
     }
   ],
@@ -706,7 +815,9 @@ const datedTracks = {
       "title": "August 10",
       "artist": "Julie Doiron",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/0yOf4dgkVq8jbB2zxVK8Zj?si=b15d2a74e23d4ecf"
+        "apple": "https://music.apple.com/us/song/august-10/454257760",
+        "spotify": "https://open.spotify.com/track/0yOf4dgkVq8jbB2zxVK8Zj?si=b15d2a74e23d4ecf",
+        "tidal": "https://tidal.com/track/25055427"
       },
     }
   ],
@@ -730,7 +841,9 @@ const datedTracks = {
       "title": "August 26–27",
       "artist": "Robo Pumpkin",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/6Fe9nwGNNnBdAa8P3P9nd9?si=b09eb336ab964160"
+        "apple": "https://music.apple.com/us/song/august-26-27/1589614252",
+        "spotify": "https://open.spotify.com/track/6Fe9nwGNNnBdAa8P3P9nd9?si=b09eb336ab964160",
+        "tidal": "https://tidal.com/track/200729667"
       },
     }
   ],
@@ -739,7 +852,9 @@ const datedTracks = {
       "title": "August 26–27",
       "artist": "Robo Pumpkin",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/6Fe9nwGNNnBdAa8P3P9nd9?si=b09eb336ab964160"
+        "apple": "https://music.apple.com/us/song/august-26-27/1589614252",
+        "spotify": "https://open.spotify.com/track/6Fe9nwGNNnBdAa8P3P9nd9?si=b09eb336ab964160",
+        "tidal": "https://tidal.com/track/200729667"
       },
     }
   ],
@@ -754,7 +869,9 @@ const datedTracks = {
       "title": "Papa Was a Rollin' Stone",
       "artist": "The Temptations",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/7MiLmLbwNoyf47xQ4TCVYp?si=3301bd5b647e47f0"
+        "apple": "https://music.apple.com/us/song/papa-was-a-rollin-stone-single-version/1430157349",
+        "spotify": "https://open.spotify.com/track/7MiLmLbwNoyf47xQ4TCVYp?si=3301bd5b647e47f0",
+        "tidal": "https://tidal.com/track/100000184"
       },
     }
   ],
@@ -763,7 +880,9 @@ const datedTracks = {
       "title": "September 4",
       "artist": "Bruno Pernadas",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/6nFC0JW4gCvlHmIYivMcWu?si=db9f9e2a91434cb7"
+        "apple": "https://music.apple.com/us/song/september-4th/1151927416",
+        "spotify": "https://open.spotify.com/track/6nFC0JW4gCvlHmIYivMcWu?si=db9f9e2a91434cb7",
+        "tidal": "https://tidal.com/track/416883499"
       },
     }
   ],
@@ -778,7 +897,9 @@ const datedTracks = {
       "title": "everyday feels like 9/11",
       "artist": "Home is Where",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2EGArYOjvb2egEEEcucio3?si=4870e8ed92574f1b"
+        "apple": "https://music.apple.com/us/song/everyday-feels-like-9-11/1671043463",
+        "spotify": "https://open.spotify.com/track/2EGArYOjvb2egEEEcucio3?si=4870e8ed92574f1b",
+        "tidal": "https://tidal.com/track/276022851"
       },
     }
   ],
@@ -787,7 +908,9 @@ const datedTracks = {
       "title": "9/12",
       "artist": "Home is Where",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/3LCamGvDQdszqhk9P0T8hB?si=a6008f0caa6e4909"
+        "apple": "https://music.apple.com/us/song/9-12/1671043464",
+        "spotify": "https://open.spotify.com/track/3LCamGvDQdszqhk9P0T8hB?si=a6008f0caa6e4909",
+        "tidal": "https://tidal.com/track/276022852"
       },
     }
   ],
@@ -820,7 +943,7 @@ const datedTracks = {
       "artist": "Kid Cudi",
       "external_links": {
         "apple": "https://music.apple.com/us/song/sept-16/1543636005",
-        "spotify": "https://open.spotify.com/track/2DT8KK9JK8HqPph9ZuWVn3?si=ad6448194c5d4912h",
+        "spotify": "https://open.spotify.com/track/3Uw2se3aQU1UFrpRBvBnB4",
         "tidal": "https://tidal.com/track/165856849"
       },
     }
@@ -831,10 +954,12 @@ const datedTracks = {
   "09-20": [],
   "09-21": [
     {
-      "title": "Earth, Wind, & Fire",
-      "artist": "September",
+      "title": "September",
+      "artist": "Earth, Wind & Fire",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/7Cuk8jsPPoNYQWXK9XRFvG?si=24f7f55606dc4469"
+        "apple": "https://music.apple.com/us/song/september/830431255",
+        "spotify": "https://open.spotify.com/track/7Cuk8jsPPoNYQWXK9XRFvG?si=24f7f55606dc4469",
+        "tidal": "https://tidal.com/track/87496366"
       },
     }
   ],
@@ -850,7 +975,9 @@ const datedTracks = {
       "title": "29 de Septiembre",
       "artist": "Las Ligas Menores",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/7G0HSW2KCyL3cyNpabPcAY?si=a101dc3d3d7047e2"
+        "apple": "https://music.apple.com/us/song/29-de-septiembre/1513276348",
+        "spotify": "https://open.spotify.com/track/7G0HSW2KCyL3cyNpabPcAY?si=a101dc3d3d7047e2",
+        "tidal": "https://tidal.com/track/141769546"
       },
     }
   ],
@@ -882,7 +1009,9 @@ const datedTracks = {
       "title": "emails i can't send",
       "artist": "Sabrina Carpenter",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2qLyo5FeWquE7HBUbcVnEy?si=476ad0c81400470f"
+        "apple": "https://music.apple.com/us/song/emails-i-cant-send/1631586651",
+        "spotify": "https://open.spotify.com/track/2qLyo5FeWquE7HBUbcVnEy?si=476ad0c81400470f",
+        "tidal": "https://tidal.com/track/236988366"
       },
     }
   ],
@@ -918,7 +1047,9 @@ const datedTracks = {
       "title": "The New Style",
       "artist": "Beastie Boys",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/0Mu1MYdE414HeybYSms5KK?si=fb68216267584fb9"
+        "apple": "https://music.apple.com/us/song/the-new-style/1440912036",
+        "spotify": "https://open.spotify.com/track/0Mu1MYdE414HeybYSms5KK?si=fb68216267584fb9",
+        "tidal": "https://tidal.com/track/636791"
       },
     },
     {
@@ -940,7 +1071,9 @@ const datedTracks = {
       "title": "Remember",
       "artist": "John Lennon",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/4IJovoHQkKgwmH9SzAKcB8?si=fe8fc9a36d65438c"
+        "apple": "https://music.apple.com/us/song/remember/1440858396",
+        "spotify": "https://open.spotify.com/track/4IJovoHQkKgwmH9SzAKcB8?si=fe8fc9a36d65438c",
+        "tidal": "https://tidal.com/track/77696176"
       },
     }
   ],
@@ -953,7 +1086,9 @@ const datedTracks = {
       "title": "A 1000 Times",
       "artist": "Hamilton Leithauser & Rostam",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2SiWdRwjHM3jTONnsusdWa?si=dab77e2a84a749a0"
+        "apple": "https://music.apple.com/us/song/a-1000-times/1773437159",
+        "spotify": "https://open.spotify.com/track/2SiWdRwjHM3jTONnsusdWa?si=dab77e2a84a749a0",
+        "tidal": "https://tidal.com/track/390690367"
       },
     }
   ],
@@ -974,7 +1109,9 @@ const datedTracks = {
       "title": "November 13th",
       "artist": "Serious Goose",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2J7fxqAFIEZ9khFejWgJzq?si=1f460d091b024095"
+        "apple": "https://music.apple.com/us/song/november-13th/1803729517",
+        "spotify": "https://open.spotify.com/track/2J7fxqAFIEZ9khFejWgJzq?si=1f460d091b024095",
+        "tidal": "https://tidal.com/track/425506982"
       }
     }
   ],
@@ -987,7 +1124,9 @@ const datedTracks = {
       "title": "November 18",
       "artist": "Drake",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/0JaVdpmiex2EP7bBzyKVTa?si=04de90852d174e6b"
+        "apple": "https://music.apple.com/us/song/november-18th/1453336211",
+        "spotify": "https://open.spotify.com/track/0JaVdpmiex2EP7bBzyKVTa?si=04de90852d174e6b",
+        "tidal": "https://tidal.com/track/104161479"
       },
     }
   ],
@@ -1018,7 +1157,9 @@ const datedTracks = {
       "title": "Sweet Baby James",
       "artist": "James Taylor",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/17PXXzOygMyXXUNLngVN5u?si=8454ecfdd5bc4d01"
+        "apple": "https://music.apple.com/us/song/sweet-baby-james/1480026455",
+        "spotify": "https://open.spotify.com/track/17PXXzOygMyXXUNLngVN5u?si=8454ecfdd5bc4d01",
+        "tidal": "https://tidal.com/track/117836709"
       },
     }
   ],
@@ -1038,7 +1179,9 @@ const datedTracks = {
       "title": "We",
       "artist": "The Roches",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2eoDsmvP2EgvOOoofyueG2?si=eca50250cebe4fa0"
+        "apple": "https://music.apple.com/us/song/we/357957245",
+        "spotify": "https://open.spotify.com/track/2eoDsmvP2EgvOOoofyueG2?si=eca50250cebe4fa0",
+        "tidal": "https://tidal.com/track/3462130"
       },
     }
   ],
@@ -1068,9 +1211,11 @@ const datedTracks = {
   "12-18": [
     {
       "title": "Margaret",
-      "artist": "Lana Del Ray",
+      "artist": "Lana Del Rey",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/1o82DwNisONAd2mu1RcGE6?si=9921c7eb72084443"
+        "apple": "https://music.apple.com/us/song/margaret-feat-bleachers/1655349418",
+        "spotify": "https://open.spotify.com/track/1o82DwNisONAd2mu1RcGE6?si=9921c7eb72084443",
+        "tidal": "https://tidal.com/track/283735639"
       },
     }
   ],
@@ -1084,14 +1229,18 @@ const datedTracks = {
       "title": "December 24",
       "artist": "Earl Sweatshirt",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/0LppLsxXXDBTqihx84BJGo?si=34f219102f2e4741"
+        "apple": "https://music.apple.com/us/song/december-24/1442400233",
+        "spotify": "https://open.spotify.com/track/0LppLsxXXDBTqihx84BJGo?si=34f219102f2e4741",
+        "tidal": "https://tidal.com/track/99564775"
       },
     },
     {
       "title": "Chateau Lobby #4",
       "artist": "Father John Misty",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/3wfF0Nw234zHY1vdIWIc2g?si=e6ad51342f424e67"
+        "apple": "https://music.apple.com/us/song/chateau-lobby-4-in-c-for-two-virgins/931563426",
+        "spotify": "https://open.spotify.com/track/3wfF0Nw234zHY1vdIWIc2g?si=e6ad51342f424e67",
+        "tidal": "https://tidal.com/track/40453266"
       },
     }
   ],
@@ -1100,21 +1249,27 @@ const datedTracks = {
       "title": "December",
       "artist": "Earth, Wind & Fire",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/6z26LTXBJFIPdpgYIl3JDM?si=91796e81de7740c4"
+        "apple": "https://music.apple.com/us/song/december-based-on-september/925024781",
+        "spotify": "https://open.spotify.com/track/6z26LTXBJFIPdpgYIl3JDM?si=91796e81de7740c4",
+        "tidal": "https://tidal.com/track/37219389"
       },
     },
     {
       "title": "25th December",
       "artist": "Everything But The Girl",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/1cwNH3dJi6KLg0xPdJgLEo?si=9c1b3c89b99344a8"
+        "apple": "https://music.apple.com/us/song/25th-december/1056463418",
+        "spotify": "https://open.spotify.com/track/1cwNH3dJi6KLg0xPdJgLEo?si=9c1b3c89b99344a8",
+        "tidal": "https://tidal.com/track/233203591"
       },
     },
     {
       "title": "It's Christmas And I Fucking Miss You",
       "artist": "Charly Bliss & PUP",
       "external_links": {
-        "spotify": "https://open.spotify.com/track/2FZmLofghTBI3Gq6HhOxuz?si=2bc8945583734301"
+        "apple": "https://music.apple.com/us/song/its-christmas-and-i-fucking-miss-you-feat-pup/1543805370",
+        "spotify": "https://open.spotify.com/track/2FZmLofghTBI3Gq6HhOxuz?si=2bc8945583734301",
+        "tidal": "https://tidal.com/track/165274105"
       },
     }
   ],
